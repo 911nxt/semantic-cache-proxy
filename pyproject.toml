@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "semantic-cache-proxy"
+version = "0.1.0"
+description = "Drop-in OpenAI-compatible semantic caching proxy with L1/L2 vector lookup, SQLite persistence, and live observability dashboard"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "911nxt" }]
+keywords = [
+    "llm",
+    "semantic-cache",
+    "openai-proxy",
+    "fastapi",
+    "cost-optimization",
+    "vector-search",
+    "ai-infrastructure",
+]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.8.0",
+    "pydantic-settings>=2.4.0",
+    "numpy>=1.26.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+semantic-cache-proxy = "semantic_cache_proxy.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/semantic_cache_proxy"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/semantic_cache_proxy/static" = "semantic_cache_proxy/static"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["B008"]

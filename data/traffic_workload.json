@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "group_id": "api_key_reset",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I reset my API token?"
+  },
+  {
+    "id": 2,
+    "group_id": "rate_limits",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "What are the API rate limits on the enterprise plan?"
+  },
+  {
+    "id": 3,
+    "group_id": "sso_saml_setup",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o",
+    "prompt": "How do I configure SAML SSO with Okta?"
+  },
+  {
+    "id": 4,
+    "group_id": "webhook_signature",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How can I verify the webhook HMAC signature?"
+  },
+  {
+    "id": 5,
+    "group_id": "invoice_download",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "Where can I download my monthly billing invoice PDF?"
+  },
+  {
+    "id": 6,
+    "group_id": "mfa_enable",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I enable two-factor authentication for my team?"
+  },
+  {
+    "id": 7,
+    "group_id": "audit_logs_export",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "claude-3-5-sonnet",
+    "prompt": "How do I export security audit logs to Amazon S3?"
+  },
+  {
+    "id": 8,
+    "group_id": "rbac_roles",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o",
+    "prompt": "How do I create a custom RBAC role with read-only permissions?"
+  },
+  {
+    "id": 9,
+    "group_id": "sdk_timeout",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "Why is the Python SDK returning HTTP 504 timeout errors?"
+  },
+  {
+    "id": 10,
+    "group_id": "cancel_subscription",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I cancel my workspace subscription?"
+  },
+  {
+    "id": 11,
+    "group_id": "data_retention",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "claude-3-5-sonnet",
+    "prompt": "What is the data retention policy for deleted records?"
+  },
+  {
+    "id": 12,
+    "group_id": "docker_deploy",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o",
+    "prompt": "How do I deploy the gateway container with Docker?"
+  },
+  {
+    "id": 13,
+    "group_id": "pagination_cursor",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gemini-2.5-flash",
+    "prompt": "How does cursor pagination work on the events endpoint?"
+  },
+  {
+    "id": 14,
+    "group_id": "ip_allowlist",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I configure an IP allowlist for API requests?"
+  },
+  {
+    "id": 15,
+    "group_id": "password_reset",
+    "kind": "seed",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I reset my forgotten account password?"
+  },
+  {
+    "id": 16,
+    "group_id": "api_key_reset",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to regenerate my API key"
+  },
+  {
+    "id": 17,
+    "group_id": "api_key_reset",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I reset my API token?"
+  },
+  {
+    "id": 18,
+    "group_id": "rate_limits",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Please tell me the API throttling quotas for our enterprise tier"
+  },
+  {
+    "id": 19,
+    "group_id": "sso_saml_setup",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o",
+    "prompt": "Guide to set up Okta SAML single sign-on"
+  },
+  {
+    "id": 20,
+    "group_id": "webhook_signature",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to validate the HMAC webhook signature"
+  },
+  {
+    "id": 21,
+    "group_id": "invoice_download",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Where can I download my monthly billing invoice PDF?"
+  },
+  {
+    "id": 22,
+    "group_id": "invoice_download",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I retrieve my monthly payment receipt PDF?"
+  },
+  {
+    "id": 23,
+    "group_id": "mfa_enable",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to turn on MFA for our organization"
+  },
+  {
+    "id": 24,
+    "group_id": "audit_logs_export",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "claude-3-5-sonnet",
+    "prompt": "Can you show me how to send security audit logs to AWS S3?"
+  },
+  {
+    "id": 25,
+    "group_id": "rbac_roles",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o",
+    "prompt": "How do I create a custom RBAC role with read-only permissions?"
+  },
+  {
+    "id": 26,
+    "group_id": "sdk_timeout",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Why does the Python client throw 504 gateway timeout errors?"
+  },
+  {
+    "id": 27,
+    "group_id": "unrelated_scim",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "Does the platform support SCIM directory provisioning?"
+  },
+  {
+    "id": 28,
+    "group_id": "cancel_subscription",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to terminate my organization subscription plan"
+  },
+  {
+    "id": 29,
+    "group_id": "data_retention",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "claude-3-5-sonnet",
+    "prompt": "Explain our retention window for removed records"
+  },
+  {
+    "id": 30,
+    "group_id": "docker_deploy",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o",
+    "prompt": "Guide to run the proxy container using Docker"
+  },
+  {
+    "id": 31,
+    "group_id": "rate_limits",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "What are the API rate limits on the enterprise plan?"
+  },
+  {
+    "id": 32,
+    "group_id": "pagination_cursor",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gemini-2.5-flash",
+    "prompt": "Explain cursor-based pagination for the events API"
+  },
+  {
+    "id": 33,
+    "group_id": "ip_allowlist",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to set up an IP whitelist for API calls"
+  },
+  {
+    "id": 34,
+    "group_id": "password_reset",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to recover my forgotten user password"
+  },
+  {
+    "id": 35,
+    "group_id": "unrelated_graphql",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gpt-4o",
+    "prompt": "How do I optimize nested GraphQL resolver queries?"
+  },
+  {
+    "id": 36,
+    "group_id": "sso_saml_setup",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o",
+    "prompt": "How do I configure SAML SSO with Okta?"
+  },
+  {
+    "id": 37,
+    "group_id": "webhook_signature",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How can I verify the webhook HMAC signature?"
+  },
+  {
+    "id": 38,
+    "group_id": "api_key_reset",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How can I rotate my API secret key?"
+  },
+  {
+    "id": 39,
+    "group_id": "unrelated_tls",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I fix expired TLS certificates in Kubernetes Ingress?"
+  },
+  {
+    "id": 40,
+    "group_id": "mfa_enable",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I enable two-factor authentication for my team?"
+  },
+  {
+    "id": 41,
+    "group_id": "audit_logs_export",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "claude-3-5-sonnet",
+    "prompt": "How do I export security audit logs to Amazon S3?"
+  },
+  {
+    "id": 42,
+    "group_id": "rbac_roles",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o",
+    "prompt": "Steps to build a custom read-only RBAC role"
+  },
+  {
+    "id": 43,
+    "group_id": "unrelated_soc2",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "claude-3-5-sonnet",
+    "prompt": "Where can our compliance team download the SOC 2 Type II report?"
+  },
+  {
+    "id": 44,
+    "group_id": "sdk_timeout",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Why is the Python SDK returning HTTP 504 timeout errors?"
+  },
+  {
+    "id": 45,
+    "group_id": "cancel_subscription",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I cancel my workspace subscription?"
+  },
+  {
+    "id": 46,
+    "group_id": "unrelated_gpu",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gpt-4o",
+    "prompt": "What are the VRAM requirements for quantized Llama inference?"
+  },
+  {
+    "id": 47,
+    "group_id": "docker_deploy",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o",
+    "prompt": "How do I deploy the gateway container with Docker?"
+  },
+  {
+    "id": 48,
+    "group_id": "data_retention",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "claude-3-5-sonnet",
+    "prompt": "What is the data retention policy for deleted records?"
+  },
+  {
+    "id": 49,
+    "group_id": "ip_allowlist",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I configure an IP allowlist for API requests?"
+  },
+  {
+    "id": 50,
+    "group_id": "unrelated_billing_tax",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I add a European VAT tax number to our account profile?"
+  },
+  {
+    "id": 51,
+    "group_id": "pagination_cursor",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gemini-2.5-flash",
+    "prompt": "How does cursor pagination work on the events endpoint?"
+  },
+  {
+    "id": 52,
+    "group_id": "password_reset",
+    "kind": "exact",
+    "expected": "exact_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I reset my forgotten account password?"
+  },
+  {
+    "id": 53,
+    "group_id": "sso_saml_setup",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o",
+    "prompt": "Help me enable Okta SAML single sign-on integration"
+  },
+  {
+    "id": 54,
+    "group_id": "webhook_signature",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How do I check the webhook HMAC signature?"
+  },
+  {
+    "id": 55,
+    "group_id": "unrelated_sandbox",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gpt-4o-mini",
+    "prompt": "Can I reset my staging database schema from the CLI?"
+  },
+  {
+    "id": 56,
+    "group_id": "rate_limits",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "What is the API request quota on the enterprise plan?"
+  },
+  {
+    "id": 57,
+    "group_id": "invoice_download",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "Steps to fetch our monthly billing invoice PDF"
+  },
+  {
+    "id": 58,
+    "group_id": "mfa_enable",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "gpt-4o-mini",
+    "prompt": "How can I activate two-factor authentication for my team?"
+  },
+  {
+    "id": 59,
+    "group_id": "audit_logs_export",
+    "kind": "paraphrase",
+    "expected": "semantic_hit",
+    "model": "claude-3-5-sonnet",
+    "prompt": "Steps to stream security audit logs to AWS S3"
+  },
+  {
+    "id": 60,
+    "group_id": "unrelated_slack",
+    "kind": "unrelated",
+    "expected": "miss",
+    "model": "gemini-2.5-flash",
+    "prompt": "How do I mute Slack alert notifications during maintenance windows?"
+  }
+]
